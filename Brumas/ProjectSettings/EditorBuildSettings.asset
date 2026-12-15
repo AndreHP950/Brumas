@@ -9,119 +9,179 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Game.unity
-    guid: c2c3770487f18254dbd9bde81553e723
-  - enabled: 1
-    path: Assets/Scenes/502.unity
-    guid: 9131ea8af0e65d446b092c78797b3335
-  - enabled: 1
-    path: Assets/Scenes/503.unity
-    guid: a6b1fa708664154459c9fba7d39c18f4
-  - enabled: 1
-    path: Assets/Scenes/504.unity
-    guid: e80efdfe725ac8948b4b98bbb5dfbce9
-  - enabled: 1
-    path: Assets/Scenes/506.unity
-    guid: cfc72a88c44a8ad4cb11aace97a39931
-  - enabled: 1
-    path: Assets/Scenes/507.unity
-    guid: 0ddd03c3ecfdf6649a1d34742a3cac46
-  - enabled: 1
-    path: Assets/Scenes/508.unity
-    guid: c9ea28bcfcf1f8f48ac21db52dda6c6a
-  - enabled: 1
-    path: Assets/Scenes/509.unity
-    guid: 41c4b6a2485c24941bed48ba99c40277
-  - enabled: 1
-    path: Assets/Scenes/510.unity
-    guid: fb2617bbd95354045a0183b97f469ecd
-  - enabled: 1
-    path: Assets/Scenes/511.unity
-    guid: 1b54866e6ca5eb8459e28f30d8af7280
-  - enabled: 1
-    path: Assets/Scenes/512.unity
-    guid: 2966262e05289d94bb8262b3f6e611a7
-  - enabled: 1
-    path: Assets/Scenes/513.unity
-    guid: 3b495eddf0a2ecd488a687d0b1cc8d6e
-  - enabled: 1
-    path: Assets/Scenes/514.unity
-    guid: 130cabfabbba4f34fa700a1e86997e93
-  - enabled: 1
-    path: Assets/Scenes/515.unity
-    guid: 72d85cb384d96e84f93a83f96fe68890
-  - enabled: 1
-    path: Assets/Scenes/516.unity
-    guid: 1ac0fab2e8a530a439c4c4fc9db7d875
-  - enabled: 1
-    path: Assets/Scenes/517.unity
-    guid: b785dc41d515fd34597cb9ff3aa9596a
-  - enabled: 1
-    path: Assets/Scenes/518.unity
-    guid: 87c0a414d7a20034f8286d865db9caef
-  - enabled: 1
-    path: Assets/Scenes/519.unity
-    guid: ea8039031bc8590478c20349f5c1186b
-  - enabled: 1
-    path: Assets/Scenes/520.unity
-    guid: 5729a3d7d81412a418788b327d3404c8
-  - enabled: 1
-    path: Assets/Scenes/521.unity
-    guid: 828e21d8e95b8354f8c22457a215be9a
-  - enabled: 1
-    path: Assets/Scenes/522.unity
-    guid: 5ba5def1208eabb4c951cbeaf7b9e602
-  - enabled: 1
-    path: Assets/Scenes/523.unity
-    guid: eb9c123eed14d1d4ca9d6c82bcf899cf
-  - enabled: 1
-    path: Assets/Scenes/524.unity
-    guid: 96187c053eb8a214698153dbc7f808dd
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra1- 3.unity
-    guid: 16ac1fb6e07c08b4b81a90509faeefd7
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra1- 2.unity
-    guid: 795549a4e9e0f364ab775bce0ea2ffc1
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra1- 1.unity
-    guid: 41ff166213bbfdb4d8160da78a7fa168
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra2.unity
-    guid: 15c5fa4d775c9d4499a23fbf4cad5516
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra3- 1.unity
-    guid: 7a3173489df1a644e8c0a381caeb5991
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra3- 2.unity
-    guid: 37646d64f9e08164cb9997691a8d1023
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra4.unity
-    guid: 9358d3c1695db924eb063f68ea4542ff
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra6.unity
-    guid: 18dd3d1fefeaea0409fd64e888dcef6e
-  - enabled: 1
-    path: Assets/Scenes/CenaExtra11.unity
-    guid: 453959cb078643549a998b0cffed7a0e
-  - enabled: 1
     path: Assets/Scenes/MenuCreditos.unity
     guid: 5aae682e6cd6b4047823857271d9fce0
   - enabled: 1
-    path: Assets/Scenes/CenaExtra8.unity
+    path: Assets/Scenes/HitoriaBenicio/Game.unity
+    guid: c2c3770487f18254dbd9bde81553e723
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/502.unity
+    guid: 9131ea8af0e65d446b092c78797b3335
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/503.unity
+    guid: a6b1fa708664154459c9fba7d39c18f4
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/504.unity
+    guid: e80efdfe725ac8948b4b98bbb5dfbce9
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/506.unity
+    guid: cfc72a88c44a8ad4cb11aace97a39931
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/507.unity
+    guid: 0ddd03c3ecfdf6649a1d34742a3cac46
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/508.unity
+    guid: c9ea28bcfcf1f8f48ac21db52dda6c6a
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/509.unity
+    guid: 41c4b6a2485c24941bed48ba99c40277
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/510.unity
+    guid: fb2617bbd95354045a0183b97f469ecd
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/511.unity
+    guid: 1b54866e6ca5eb8459e28f30d8af7280
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/512.unity
+    guid: 2966262e05289d94bb8262b3f6e611a7
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/513.unity
+    guid: 3b495eddf0a2ecd488a687d0b1cc8d6e
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/514.unity
+    guid: 130cabfabbba4f34fa700a1e86997e93
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/515.unity
+    guid: 72d85cb384d96e84f93a83f96fe68890
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/516.unity
+    guid: 1ac0fab2e8a530a439c4c4fc9db7d875
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/517.unity
+    guid: b785dc41d515fd34597cb9ff3aa9596a
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/518.unity
+    guid: 87c0a414d7a20034f8286d865db9caef
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/519.unity
+    guid: ea8039031bc8590478c20349f5c1186b
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/520.unity
+    guid: 5729a3d7d81412a418788b327d3404c8
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/521.unity
+    guid: 828e21d8e95b8354f8c22457a215be9a
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/522.unity
+    guid: 5ba5def1208eabb4c951cbeaf7b9e602
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/523.unity
+    guid: eb9c123eed14d1d4ca9d6c82bcf899cf
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/524.unity
+    guid: 96187c053eb8a214698153dbc7f808dd
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra1- 3.unity
+    guid: 16ac1fb6e07c08b4b81a90509faeefd7
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra1- 2.unity
+    guid: 795549a4e9e0f364ab775bce0ea2ffc1
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra1- 1.unity
+    guid: 41ff166213bbfdb4d8160da78a7fa168
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra2.unity
+    guid: 15c5fa4d775c9d4499a23fbf4cad5516
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra3- 1.unity
+    guid: 7a3173489df1a644e8c0a381caeb5991
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra3- 2.unity
+    guid: 37646d64f9e08164cb9997691a8d1023
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra4.unity
+    guid: 9358d3c1695db924eb063f68ea4542ff
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra6.unity
+    guid: 18dd3d1fefeaea0409fd64e888dcef6e
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra7.unity
+    guid: 5d509b00b5f450d45b552c2e91250f79
+  - enabled: 1
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra8.unity
     guid: 3116e30cc3f88fa4c86860aca619bf99
   - enabled: 1
-    path: Assets/Scenes/CenaExtra8 1.unity
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra8 1.unity
     guid: d5df5723fb77a89458d62d822db43918
   - enabled: 1
-    path: Assets/Scenes/CenaExtra9.unity
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra9.unity
     guid: d13a2e51cdcebb0469e73bf183118d1c
   - enabled: 1
-    path: Assets/Scenes/CenaExtra10- 1.unity
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra10- 1.unity
     guid: 85d0ecac2c699cc4e803000186f2ddf6
   - enabled: 1
-    path: Assets/Scenes/CenaExtra7.unity
-    guid: 5d509b00b5f450d45b552c2e91250f79
+    path: Assets/Scenes/HitoriaBenicio/CenaExtra11.unity
+    guid: 453959cb078643549a998b0cffed7a0e
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/201.unity
+    guid: 2c0370e2944fe144a810a0f960f64353
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/202.unity
+    guid: 8aab6706ec33140439ffb7c96942b02e
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/203.unity
+    guid: 8b155ee637956234e8dbc0f7c4a4a48d
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/204.unity
+    guid: 76c7e842473949f4387f306c5fcf96cb
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/205.unity
+    guid: 9d9fb4d254336c24c99016e72d9efde0
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/206.unity
+    guid: ee7ecceaf0742cd47ace005a5351f458
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/207.unity
+    guid: 4f60a5fff18248641a6d6a1c553206e1
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/208.unity
+    guid: 4e61d16d7743a20498c3f686317df15c
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/209.unity
+    guid: f29f93ba67ddb87469c1b6f864eb5146
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/210.unity
+    guid: e723ca94f206d814f819b3821ff180f6
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/211.unity
+    guid: b1cb9fd61ae32bb4f8d6f0d20029531e
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/212.unity
+    guid: 0ec9ad80475bbbb46abbd443d3494ac5
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/213.unity
+    guid: 01276fbf764f1fc47aa64ebccba7d3b5
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/214.unity
+    guid: 9bfd216790c76564b90b0d4e06089e59
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/215.unity
+    guid: 7be87deba496d724295c2ea7d5c42b00
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/216.unity
+    guid: 9a96db2db26ad1f4fa79d1b6a5edf3ca
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/217.unity
+    guid: cd8ba9c28d9de8e4bb7c0bd074d5dc14
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/218.unity
+    guid: 90024e3efb82dfb4cbc6c37de3a0ec8b
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/219.unity
+    guid: 19a64307127a69342a50a655f15632b2
+  - enabled: 1
+    path: Assets/Scenes/HistoriaCachorro/220.unity
+    guid: c87cbfb57fc99b84fa785a35631b265d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

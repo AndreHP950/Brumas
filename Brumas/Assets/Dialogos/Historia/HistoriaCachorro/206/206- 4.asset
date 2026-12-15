@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 206- 4
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Tup\xE3 v\xEA a porta traseira da caminhonete se abrir, e um homem faz gestos
+    para que ele entre na ca\xE7amba."
+  nextDialog:
+  - {fileID: 11400000, guid: ecdc8d5b7fd1dcf4e828b4482567a3f0, type: 2}
+  - {fileID: 11400000, guid: 3ff131f49751deb4ab7b039ec6ae4889, type: 2}

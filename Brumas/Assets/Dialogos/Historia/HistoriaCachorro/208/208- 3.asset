@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 208- 3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Aquilo \xE9 um atalho para o rio, mas nada obriga Tup\xE3 a correr esse
+    risco."
+  nextDialog:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: 0132706b192a92447b70bf0a6c7b7292, type: 2}

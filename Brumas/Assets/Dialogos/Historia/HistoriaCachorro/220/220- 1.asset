@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 220- 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Ao chegar \xE0 comunidade ind\xEDgena que vive \xE0s margens do rio, Tup\xE3
+    \xE9 recebido com festa pelas crian\xE7as. "
+  nextDialog:
+  - {fileID: 11400000, guid: 89c0fe3c0bf9c5c49a8e44040f115f89, type: 2}
+  - {fileID: 11400000}

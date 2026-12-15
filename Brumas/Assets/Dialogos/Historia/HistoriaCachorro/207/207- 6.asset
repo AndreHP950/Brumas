@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 207- 6
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Tup\xE3 volta a deitar o focinho no assoalho. Por\xE9m, ele escuta bem ao
+    longe um barulho diferente, e sente um calafrio de medo, como um pressentimento
+    de algo muito ruim; "
+  nextDialog:
+  - {fileID: 11400000, guid: 3006ccee9b90d0444a003e0f0a251063, type: 2}
+  - {fileID: 11400000, guid: 4d0490413765a3c4b87a223ef1692636, type: 2}

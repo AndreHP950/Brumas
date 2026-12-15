@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 207- 5
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Ao fazer isso a senhora se assusta um pouco e vira para Tup\xE3, resmungando
+    algumas palavras, por\xE9m, com um sorriso no rosto."
+  nextDialog:
+  - {fileID: 11400000, guid: 6728dec293f62c940bc9c65a9f94ef88, type: 2}
+  - {fileID: 11400000, guid: d3b069adf448006439fdfa8dfcd4b8a4, type: 2}

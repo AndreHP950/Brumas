@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 207- 2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Ela o leva para sua casa no alto de um morro, onde tem v\xE1rios outros
+    animais em seu quintal enorme: alguns outros cachorros, cavalos, galinhas, gatos
+    e at\xE9 p\xE1ssaros"
+  nextDialog:
+  - {fileID: 11400000, guid: 030d90e5d72e05948b700f47dbf802c7, type: 2}
+  - {fileID: 11400000, guid: 9449f30c6463ee943988e3eb6fa56c1e, type: 2}

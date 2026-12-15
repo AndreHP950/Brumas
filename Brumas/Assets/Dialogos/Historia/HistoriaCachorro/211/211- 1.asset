@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 211- 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Tup\xE3 acaba n\xE3o alertando a Dona Maria. Pode ter sido s\xF3 uma m\xE1
+    impress\xE3o, e ele j\xE1 tinha assustado a D. Maria uma vez com aquele mo\xE7o
+    passando pela rua."
+  nextDialog:
+  - {fileID: 11400000, guid: 905b7867f3005bf4dab39a532a38c667, type: 2}
+  - {fileID: 11400000}

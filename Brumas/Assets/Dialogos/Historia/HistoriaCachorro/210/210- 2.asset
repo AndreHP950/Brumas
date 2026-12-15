@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 210- 2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Ap\xF3s passar ele sente algo correndo atr\xE1s dele: Tup\xE3 olha para
+    tr\xE1s e congela de medo: o boi est\xE1 indo \"a toda\" na sua dire\xE7\xE3o!"
+  nextDialog:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: a6e2ba9756166ba4285adc67568d7cfc, type: 2}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 205- 5
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Maria finalmente resolve reparar na barulheira e vai para o lado de fora
+    ver o que est\xE1 acontecendo."
+  nextDialog:
+  - {fileID: 11400000, guid: 4100078615f465b48bac9d087e6f91c1, type: 2}
+  - {fileID: 11400000, guid: 663c52044bdfccc45ae9dbaeca72b4ea, type: 2}

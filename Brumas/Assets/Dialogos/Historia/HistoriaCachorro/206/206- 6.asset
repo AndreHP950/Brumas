@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 206- 6
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "O homem continua a fazer alguns gestos, enquanto o vidro do grande monstro
+    mec\xE2nico se abre, surgindo de dentro dele outro homem, de barba engra\xE7ada,
+    que repete os mesmos gestos, e chama seu nome."
+  nextDialog:
+  - {fileID: 11400000, guid: 508da1d7146498c4483e02213c38c93d, type: 2}
+  - {fileID: 11400000, guid: ecdc8d5b7fd1dcf4e828b4482567a3f0, type: 2}

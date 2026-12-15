@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 202- 2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Durante o caminho, Tup\xE3 recebe carinho e tem alguns carrapatos retirados.
+    Sente-se acomodado e dorme um pouco no banco do carro, bem mais confort\xE1vel
+    que os cobertores velhos."
+  nextDialog:
+  - {fileID: 11400000, guid: 336680e4b332ca34bb5255113164f6a8, type: 2}
+  - {fileID: 11400000, guid: ae7d58d8894bece46b7a5589430685e6, type: 2}

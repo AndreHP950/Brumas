@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 206- 2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "Ao se aproximar do carro, seu rabinho encolhe, ficando entre as pernas:
+    \xE9 poss\xEDvel sentir um certo medo e uma pequena vontade de sair correndo
+    em dire\xE7\xE3o oposta..."
+  nextDialog:
+  - {fileID: 11400000, guid: 3ff131f49751deb4ab7b039ec6ae4889, type: 2}
+  - {fileID: 11400000, guid: fe51e3c7c121c6744ad88c5c6d2f32a0, type: 2}

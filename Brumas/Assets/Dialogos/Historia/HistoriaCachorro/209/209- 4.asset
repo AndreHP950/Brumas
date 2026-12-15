@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56125dd1455489e4382a286177ec37c9, type: 3}
+  m_Name: 209- 4
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoBase
+  text: "O homem at\xE9 aparece mais tarde, por\xE9m, entretido com o seu pod\xE3o,apenas
+    afaga a cabe\xE7a de Tup\xE3 e continua a trabalhar."
+  nextDialog:
+  - {fileID: 11400000, guid: 0c8de7789a91a134fab0fb0d9b0fbde8, type: 2}
+  - {fileID: 11400000, guid: 1d259470af0efd1418f75fddec44a617, type: 2}
